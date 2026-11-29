@@ -1,18 +1,8 @@
-# atualizacao: gerado pelo tools\gerar_patch.py em 2026-11-29 14:40
-dinput8.dll e99035ca3614b49133f59847d43b82c86b411fcb tamanho=249856 pacote=128876
-josiete.dll ab650e1ef457473f5653e12bf231d262d0690acf tamanho=2830336 pacote=802825
-Character\Animus\Ani\RFSINFO.DAT 1aeab9edb602398a6de4e85dfbeb6d08db1c8668 tamanho=109 pacote=211
-Character\Animus\Mesh\RFSINFO.DAT 254a2ed15102140bd78fdc0ef13b05952ef1dd23 tamanho=101 pacote=204
-Character\Monster\Ani\PAYBACK.RFS b4f35ccc8097710e0480297b45d05b07cd38b7a8 tamanho=88358 pacote=40175
-Character\Monster\Ani\RFSINFO.DAT 68bbd74f77d4072e7657f5c67dd85130805628f0 tamanho=1090 pacote=496
-Character\Monster\Mesh\RFSINFO.DAT 8da408ef1fc247588c32aace2ae1c2b7baf274c1 tamanho=945 pacote=449
-Character\Npc\Ani\PAYBACK.RFS a392abde433d68ab570aa2ee72e48448807cc856 tamanho=488580 pacote=313786
-Character\Npc\Ani\RFSINFO.DAT 4c0200d67bf123da6c2e07a1a01c34ed76a3d632 tamanho=378 pacote=316
+# atualizacao: gerado pelo tools\gerar_patch.py em 2026-11-29 19:58
+dinput8.dll b66cef2bf41492ca00060c4a5ff6a484fe5ee400 tamanho=249856 pacote=128893
+josiete.dll 6e401a693fad1f5db745b0fe2d874e6b62983bf3 tamanho=2837504 pacote=805803
 Character\Player\Ani\PAYBACK.RFS b188f4f3423eb8e582d70842bb16392ad89e2e3b tamanho=22069090 pacote=13005068
 Character\Player\Ani\RFSINFO.DAT ce80eae4b6f56c4b3f66743bba5cc80dcff10fca tamanho=714 pacote=368
-Character\Player\Mesh\RFSINFO.DAT 9cf37b83d91d2867fb4f7e675b4b79c6a00a2033 tamanho=1071 pacote=424
-Character\Unit\Ani\RFSINFO.DAT e6efc402eccaa7f94a46a15dfed797774d4f3c68 tamanho=87 pacote=209
-Character\Unit\Mesh\RFSINFO.DAT 777c0b4be4e9023ffbe72cddb4d44a7bbe6f22f2 tamanho=109 pacote=217
 DataTable\Character.edf 3c2d3a0cfce683a982b5133a957b46f61f1f0eab tamanho=721509 pacote=98068
 DataTable\EventShip.edf a2b835bee88c4b5ba2dd5fc43003d09b1524eae8 tamanho=41609 pacote=14372
 DataTable\Item.edf 4844e6241ee2fba640665cac4d038b3422ff8b30 tamanho=15090823 pacote=2975731
