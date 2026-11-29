@@ -1,6 +1,6 @@
-# atualizacao: gerado pelo tools\gerar_patch.py em 2026-11-28 21:07
-dinput8.dll 7c0d6e60314d18e098a8e46fa51c9d3d28868ec1 tamanho=249856 pacote=128876
-josiete.dll 9d95f407955e3a614c15e03ed8e08ed203c7b0f7 tamanho=2829312 pacote=802210
+# atualizacao: gerado pelo tools\gerar_patch.py em 2026-11-29 09:23
+dinput8.dll e99035ca3614b49133f59847d43b82c86b411fcb tamanho=249856 pacote=128876
+josiete.dll f77c505c6394821da448a3bea372cf36737dbd8b tamanho=2829312 pacote=802314
 Character\Player\Ani\ACCRETIA_MELEE_BASHEXPLOSION_DAXE_00.ANI 7941c9ea8a082d86076626823a5125caf6998496 tamanho=41418 pacote=24501
 Character\Player\Ani\ACCRETIA_MELEE_BASHEXPLOSION_DSWORD_00.ANI 9bf1958171995b72b76da08fe52fa348431bef7a tamanho=42646 pacote=24811
 Character\Player\Ani\ACCRETIA_MELEE_BASHEXPLOSION_RAXE_00.ANI 04fadd059a073a1be5d8248214a22642ab9b814e tamanho=42210 pacote=25152
