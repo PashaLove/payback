@@ -1,4 +1,4 @@
-# atualizacao: gerado pelo tools\gerar_patch.py em 2026-12-03 23:20
+# atualizacao: gerado pelo tools\gerar_patch.py em 2026-12-03 23:53
 dinput8.dll 69172f283025e7d6b88291f51ec7bc52cbd229e8 tamanho=250368 pacote=129146
 josiete.dll beb93a2a2b6fa7a18b1c5751803ecf939c2a933d tamanho=2861568 pacote=814489
 Character\Player\Ani\PAYBACK.RFS b188f4f3423eb8e582d70842bb16392ad89e2e3b tamanho=22069090 pacote=13005068
