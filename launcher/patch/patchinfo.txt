@@ -1,6 +1,6 @@
-# atualizacao: gerado pelo tools\gerar_patch.py em 2026-12-04 00:36
-dinput8.dll 69172f283025e7d6b88291f51ec7bc52cbd229e8 tamanho=250368 pacote=129146
-josiete.dll beb93a2a2b6fa7a18b1c5751803ecf939c2a933d tamanho=2861568 pacote=814489
+# atualizacao: gerado pelo tools\gerar_patch.py em 2026-12-06 11:19
+dinput8.dll 11ac1b80eedbd6b65745d70aa074c1d2b4626946 tamanho=250880 pacote=129288
+josiete.dll dcc95518797436b3016430bffa574fe0327d1d22 tamanho=3183616 pacote=886496
 Character\Player\Ani\PAYBACK.RFS b188f4f3423eb8e582d70842bb16392ad89e2e3b tamanho=22069090 pacote=13005068
 Character\Player\Ani\RFSINFO.DAT ce80eae4b6f56c4b3f66743bba5cc80dcff10fca tamanho=714 pacote=368
 DataTable\Character.edf 3c2d3a0cfce683a982b5133a957b46f61f1f0eab tamanho=721509 pacote=98068
@@ -131,7 +131,7 @@ Effect\SkillPB\WhirlBlitz\WhirlBlitz_c_0E_lv7.spt fa3872c16c1ee77635a216d017ae78
 Effect\SkillPB\WhirlBlitz\WhirlBlitz_d_lv1.spt 517d21fcb29a9d59a59c68a9b065f589a7de34e4 tamanho=148 pacote=323
 Effect\SkillPB\WhirlBlitz\WhirlBlitz_d_lv4.spt 517d21fcb29a9d59a59c68a9b065f589a7de34e4 tamanho=148 pacote=323
 Effect\SkillPB\WhirlBlitz\WhirlBlitz_d_lv7.spt 517d21fcb29a9d59a59c68a9b065f589a7de34e4 tamanho=148 pacote=323
-SirinMods\sirinmods.spr 4e6278bb6dfb83516727b704b294a1da89c4a1ff tamanho=1370200 pacote=90393
+SirinMods\sirinmods.spr bf50ac7c55c0d8fd9d22a47e4e6806dac4e53b48 tamanho=1957292 pacote=157736
 SirinMods\effects\arena\ar_carrier_b_mag.spt 52be3afb09bbca1e3b3e8a6cb1020e12d34941d0 tamanho=223 pacote=296
 SirinMods\effects\arena\ar_carrier_r_mag.spt 3953785b593ca7e289e0a5712319f68a8cecef3f tamanho=214 pacote=291
 SirinMods\effects\arena\ar_fire_mag.spt de557f15d95c4cdc1161e588c69433daac0e5f46 tamanho=69 pacote=243
