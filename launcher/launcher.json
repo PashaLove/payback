@@ -8,11 +8,11 @@
 // de Patch (o modo "Launcher novo"): a versão, o SHA-256 e o tamanho do exe que fica em exe\, aqui no GitHub.
 {
   "launcher": {
-    "versao": "2.2.0",
-    "sha256": "9409fef673d0d4a119d38eaffb220b19ad3c139b1326257fdd9dffc783ba1985",
-    "tamanho": 3852800,
+    "versao": "2.2.1",
+    "sha256": "c85520bc3d6ada3dfc66a3953ec0f5bf56c1eaa72311de8d7b08e2fbf5152c19",
+    "tamanho": 3855360,
     "url": "exe/RF PayBack Launcher.exe",
-    "notas": "- A logo do Premium no jogo agora acompanha a conta que entrou\n- As atualizações do jogo mais seguras: a lista dos arquivos vem por HTTPS\n- Correções nas notícias, nos vídeos e nos GIFs",
+    "notas": "- A verificação em duas etapas (2FA) funciona: os botões do pedido do código respondem e o jogo abre depois dele\n- O código também é pedido quando o servidor exige na entrada no mundo\n- O antisserrilhado (MSAA) vai até 8x",
     "obrigatoria": false
   },
   "versao": 1,
